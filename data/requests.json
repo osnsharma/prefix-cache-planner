@@ -1,0 +1,47 @@
+[
+  {
+    "id": "r1",
+    "prompt": "you are a support assistant answer only from the context below returns are free within thirty days and the label is prepaid question how long do i have to return an item",
+    "max_output": 120
+  },
+  {
+    "id": "r2",
+    "prompt": "you are a support assistant answer only from the context below shipping is free over fifty and takes three working days question when does shipping cost nothing",
+    "max_output": 120
+  },
+  {
+    "id": "r3",
+    "prompt": "you are a support assistant answer only from the context below returns are free within thirty days and the label is prepaid question is the return label paid for",
+    "max_output": 120
+  },
+  {
+    "id": "r4",
+    "prompt": "you are a support assistant answer only from the context below warranty covers manufacturing faults for two years from purchase question what does the warranty cover",
+    "max_output": 120
+  },
+  {
+    "id": "r5",
+    "prompt": "you are a support assistant answer only from the context below shipping is free over fifty and takes three working days question how many days does delivery take",
+    "max_output": 120
+  },
+  {
+    "id": "r6",
+    "prompt": "you are a support assistant answer only from the context below returns are free within thirty days and the label is prepaid question can i return an opened item",
+    "max_output": 120
+  },
+  {
+    "id": "r7",
+    "prompt": "you are a support assistant answer only from the context below warranty covers manufacturing faults for two years from purchase question how long is the warranty",
+    "max_output": 120
+  },
+  {
+    "id": "r8",
+    "prompt": "you are a support assistant answer only from the context below question what are your opening hours",
+    "max_output": 120
+  },
+  {
+    "id": "r9",
+    "prompt": "you are a support assistant answer only from the context below shipping is free over fifty and takes three working days question do you ship internationally",
+    "max_output": 120
+  }
+]
