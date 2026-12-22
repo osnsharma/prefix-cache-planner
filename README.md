@@ -57,9 +57,15 @@ cache capacity: 60 tokens, 9 requests
 
 ```
 $ python3 -m prefix_cache simulate --requests data/requests.json --capacity 60 --order lex
-  r1   0 prompt tokens,   0 cached,  32 fresh, $0.000096
-  r2  11 prompt tokens,  11 cached,  16 fresh, $0.000051
-  ...
+  r8      17 prompt tokens,   0 cached,  17 fresh, $0.000051
+  r6      29 prompt tokens,  11 cached,  18 fresh, $0.000057
+  r1      32 prompt tokens,  23 cached,   9 fresh, $0.000034
+  r3      29 prompt tokens,  23 cached,   6 fresh, $0.000025
+  r9      26 prompt tokens,  11 cached,  15 fresh, $0.000048
+  r5      28 prompt tokens,  22 cached,   6 fresh, $0.000025
+  r2      27 prompt tokens,  22 cached,   5 fresh, $0.000022
+  r7      26 prompt tokens,  11 cached,  15 fresh, $0.000048
+  r4      26 prompt tokens,  21 cached,   5 fresh, $0.000021
 9 requests, 240 prompt tokens, 144 cached (60.0%), 4 evictions, $0.000331
 ```
 
@@ -89,7 +95,7 @@ demo.py                   the run printed above
 
 ```
 $ python3 -m unittest discover -s tests -p 'test_*.py'
-Ran 43 tests in 0.017s
+Ran 43 tests in 0.018s
 
 OK
 ```
